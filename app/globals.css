@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 36% 96%; /* Warm Linen #F9F7F2 */
+    --foreground: 0 0% 20%; /* Charcoal Stone #333333 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 102 45% 21%; /* Deep Forest Green #2D4F1E */
+    --primary-foreground: 43 36% 96%;
+
+    --secondary: 102 22% 59%; /* Sage Leaf #8DAA81 */
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 102 10% 90%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 15 56% 62%; /* Soft Terracotta #D48166 */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 153 10% 85%;
+    --input: 153 10% 85%;
+    --ring: 153 38% 28%;
+
+    --radius: 1.5rem; /* rounded-3xl approx */
+
+    --font-playfair: 'Playfair Display', serif;
+    --font-inter: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary-gradient {
+    @apply bg-gradient-to-r from-[#2D4F1E] to-[#4A6741] text-white font-montserrat uppercase tracking-wide hover:shadow-lg hover:to-[#2D4F1E] transition-all duration-300;
+  }
+  
+  .card-premium {
+    @apply bg-white rounded-3xl border border-gray-100 shadow-sm backdrop-blur-sm; 
+  }
+}
+
+@layer base {
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 102 45% 21%;
+    --primary-foreground: 43 36% 96%;
+    --secondary: 102 22% 59%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 102 10% 20%;
+    --muted-foreground: 102 10% 80%;
+    --accent: 15 56% 62%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 153 10% 20%;
+    --ring: 153 38% 28%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
